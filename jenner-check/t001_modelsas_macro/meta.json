@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_modelsas_macro",
+  "source_file": "Home task SEB.sas",
+  "source_blob_sha": "9c9876c8edd3b1ee009a38d49d495139a33cb808",
+  "source_commit": "d2a7f9240617b36f08b71a352a5f55218196660b",
+  "notes": "Author's script unmodified: ModelSAS macro called 5 times, building All_inputs and All_clients; no external data needed; options obs=100 cap in autoexec."
+}

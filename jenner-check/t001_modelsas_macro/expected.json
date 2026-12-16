@@ -1,0 +1,25 @@
+{
+  "_captured_at": "2026-12-16T09:19:16.456109Z",
+  "_captured_run_id": "r_2623955a3b274f2297c63ac191812454",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Appending WORK.INPUT_5 to WORK.ALL_INPUTS.",
+    "NOTE: The data set WORK.ALL_CLIENTS has 5 observations and 4 variables.",
+    "NOTE: Format FORDATE has been output."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The variable Factor5 in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable Factor5 in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable Factor5 in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable Factor5 in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable Factor5 in the DROP, KEEP, or RENAME list has never been referenced."
+    ]
+  }
+}
